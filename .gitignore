@@ -1,0 +1,14 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Runtime generated log
+log.txt
+
+# Editor / IDE files
+.vscode/
+.vs/
